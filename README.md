@@ -16,6 +16,6 @@ Uses brighter symbols (like `@` and `#`) for lit spots and softer symbols (like 
 Refreshes the same spot on screen over and over instead of scrolling down like a log. 
 
 Tech Stack:
-C++11 + Standard Library (<iostream>, <vector>, <cmath>, <thread>, <chrono>)
+C++11 + Standard Library (iostream, vector, cmath, thread, chrono)
 g++ compiler 
 ANSI-compatible terminal emulator
